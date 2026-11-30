@@ -1,0 +1,287 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+
+
+
+.navbar {
+    width: 100%;
+    height: 90px;
+
+    background: linear-gradient(to right, #a64f7b, #b33f73);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    color: white;
+}
+
+.logo i {
+    font-size: 48px;
+}
+
+.logo h2 {
+    font-size: 29px;
+    font-weight: bold;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    padding: 15px 18px;
+    border-radius: 10px;
+
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-links .active {
+    background-color: white;
+    color: #925071;
+}
+
+.nav-divider {
+    width: 2px;
+    height: 35px;
+
+    background-color: white;
+
+    margin: 0 12px;
+}
+
+
+
+.main-container {
+    width: 89%;
+    margin: 45px auto;
+}
+
+
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 32px;
+}
+
+.page-heading h1 {
+    color: #a64f7b;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.empty-space {
+    width: 220px;
+}
+
+
+
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 18px;
+
+    border: 2px solid #9b6683;
+    border-radius: 10px;
+
+    color: #925071;
+    background-color: white;
+
+    text-decoration: none;
+
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #f9eff4;
+}
+
+
+
+
+.course-card {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 35px;
+
+    padding: 30px;
+
+    border: 2px solid #dedede;
+    border-radius: 13px;
+
+    min-height: 695px;
+}
+
+
+
+
+.course-information {
+    width: 65%;
+}
+
+.course-information table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    border: 2px solid #dedede;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.course-information th,
+.course-information td {
+    border: 1px solid #dedede;
+
+    padding: 10px 15px;
+
+    font-size: 20px;
+    text-align: left;
+
+    line-height: 1.4;
+}
+
+.course-information th {
+    width: 35%;
+
+    background-color: #f9eff4;
+
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.course-information td {
+    background-color: white;
+}
+
+
+
+.course-actions {
+    width: 35%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 38px;
+
+    padding-top: 12px;
+}
+
+
+
+
+.register-btn {
+    width: 100%;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    background-color: #a64f7b;
+    color: white;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.register-btn i {
+    font-size: 25px;
+}
+
+.register-btn:hover {
+    background-color: #851344;
+}
+
+
+
+.notes-box {
+    width: 100%;
+
+    padding: 20px;
+
+    background-color: #f9eff4;
+
+    border-radius: 13px;
+}
+
+.notes-box h3 {
+    color: #81415f;
+
+    font-size: 20px;
+
+    text-decoration: underline;
+
+    margin-bottom: 10px;
+}
+
+.notes-box ul {
+    padding-left: 22px;
+}
+
+.notes-box li {
+    font-size: 18px;
+
+    line-height: 1.55;
+
+    margin-bottom: 7px;
+}
+
+.notes-box li:last-child {
+    margin-bottom: 0;
+}

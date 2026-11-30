@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Manage Students</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="CSS/admin-manage-students.css">
+</head>
+
+<body>
+    <header class="top-navbar">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>Student Course Registration System</h2>
+        </div>
+        <div class="admin-menu">
+            <i class="fa-regular fa-user user-icon"></i>
+            <span>Admin</span>
+            <i class="fa-solid fa-chevron-down arrow"></i>
+            <span class="nav-divider"></span>
+            <a href="index.html">Logout</a>
+        </div>
+    </header>
+    <div class="main-layout">
+        <aside class="sidebar">
+            <ul class="sidebar-links">
+                <li>
+                    <a href="admin-dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manager-manage-courses.html">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Manage Courses
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <div class="page-heading">
+
+                <h1>Manage Students</h1>
+                <button class="add-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Student
+                </button>
+            </div>
+            <section class="filters">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input
+                        type="text"
+                        placeholder="Search by ID, Name or Email...">
+                </div>
+                <div class="filter-group">
+                    <label for="department">Department:</label>
+                    <select id="department">
+                        <option>All</option>
+                        <option>CS</option>
+                        <option>IS</option>
+                        <option>IT</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="status">Status:</label>
+                    <select id="status">
+                        <option>All</option>
+                        <option>Active</option>
+                        <option>Blocked</option>
+                    </select>
+                </div>
+            </section>
+            <section class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>S2024001</td>
+
+                            <td>Ahmed Mohamed</td>
+
+                            <td>ahmed@sci.edu.eg</td>
+
+                            <td>CS</td>
+
+                            <td>
+                                <span class="status active-status">
+                                    Active
+                                </span>
+                            </td>
+                            <td>
+                                <div class="action-buttons">
+
+                                    <button class="view-btn" title="View">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn" title="Edit">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn" title="Delete">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>S2024002</td>
+                            <td>Sara Ali</td>
+                            <td>sara@sci.edu.eg</td>
+                            <td>IS</td>
+
+                <td>
+                                <span class="status active-status">
+                                    Active
+                                </span>
+                            </td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="view-btn" title="View">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                    <button class="edit-btn" title="Edit">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn" title="Delete">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+
+                                </div>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>S2024003</td>
+
+                            <td>Omar Hassan</td>
+
+                            <td>omar@sci.edu.eg</td>
+
+                            <td>CS</td>
+
+                            <td>
+                                <span class="status blocked-status">
+                                    Blocked
+                                </span>
+                            </td>
+
+                            <td>
+                                <div class="action-buttons">
+
+                                    <button class="view-btn" title="View">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+
+                                    <button class="edit-btn" title="Edit">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+
+                                    <button class="delete-btn" title="Delete">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </td>
+                       </tr>
+                    </tbody>
+                </table>
+            </section>
+
+
+            <section class="details-window">
+
+                <div class="details-header">
+
+                    <h2>View Student Details</h2>
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </div>
+
+
+                <div class="details-content">
+
+                    <div class="student-information">
+
+                        <div class="student-profile">
+
+                            <div class="profile-icon">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+
+                            <div class="student-name">
+
+                                <h3>Ahmed Mohamed</h3>
+
+                                <p>Student ID: S2024001</p>
+
+                                <span class="status active-status">
+                                    Active
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="contact-information">
+
+                            <div>
+                                <i class="fa-solid fa-building-columns"></i>
+                                <strong>Department:</strong>
+                                <span>CS</span>
+                            </div>
+
+                            <div>
+                                <i class="fa-regular fa-envelope"></i>
+                                <strong>Email:</strong>
+                                <span>ahmed@sci.edu.eg</span>
+                            </div>
+
+                            <div>
+                                <i class="fa-solid fa-phone"></i>
+                                <strong>Phone:</strong>
+                                <span>01012345678</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="details-tabs">
+
+                        <div class="tab active-tab">
+                            <i class="fa-solid fa-book-open"></i>
+                            Registered Courses
+                        </div>
+
+                        <div class="tab">
+                            <i class="fa-regular fa-credit-card"></i>
+                            Payment History
+                        </div>
+
+                    </div>
+
+
+                    <div class="registered-table">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Course Code</th>
+                                    <th>Course Name</th>
+                                    <th>Department</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>CS101</td>
+                                    <td>Introduction to Programming</td>
+                                    <td>CS</td>
+                                    <td>
+                                        <span class="status active-status">
+                                            Registered
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>CS102</td>
+                                    <td>Data Structures</td>
+                                    <td>CS</td>
+                                    <td>
+                                        <span class="status active-status">
+                                            Registered
+                                        </span>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+
+
+
+.navbar {
+    width: 100%;
+    height: 80px;
+
+    background: linear-gradient(to right, #a64f7b, #b65c83);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 45px;
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 5px;
+}
+
+.nav-links a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 18px;
+    border-radius: 10px;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-links .active {
+    background-color: white;
+    color: #a64f7b;
+}
+
+.nav-links .logout {
+    border-left: 2px solid white;
+    margin-left: 12px;
+    padding-left: 12px;
+}
+
+
+
+
+.container {
+    padding: 45px 28px;
+}
+
+.container h1 {
+    color: #a64f7b;
+    font-size: 42px;
+    margin-bottom: 38px;
+}
+
+
+
+
+.payment-table-container {
+    width: 100%;
+    border: 2px solid #dedede;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+thead {
+    background-color: #a64f7b;
+    color: white;
+}
+
+thead th {
+    padding: 18px 12px;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 12px 10px;
+    font-size: 18px;
+    border: 1px solid #dedede;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f5f7;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #f2e5ec;
+}
+
+
+
+
+.status {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 9px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.successful {
+    background-color: #d9f2dc;
+    color: #176b2b;
+}
+
+.pending {
+    background-color: #fff0c2;
+    color: #805500;
+}
+
+.failed {
+    background-color: #f9d9dc;
+    color: #9b252b;
+}
+
+
+
+
+.view-btn {
+    background-color: #a64f7b;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 12px 24px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background-color: #873e64;
+}
+
+
+
+
+.payment-details {
+    width: 750px;
+    margin: 52px auto 30px;
+
+    border: 1px solid #dedede;
+    border-radius: 12px;
+
+    background-color: white;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+
+
+
+.details-header {
+    height: 56px;
+
+    background-color: #a64f7b;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+}
+
+.details-header h2 {
+    font-size: 24px;
+}
+
+.close-icon {
+    font-size: 32px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+
+
+
+.details-body {
+    padding: 22px 30px 18px;
+}
+
+
+
+
+.details-table {
+    width: 100%;
+    border: 1px solid #dedede;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.details-table th,
+.details-table td {
+    padding: 9px 22px;
+    border: 1px solid #dedede;
+    font-size: 18px;
+}
+
+.details-table th {
+    width: 35%;
+    background-color: #f8eff3;
+    font-weight: bold;
+}
+
+.details-table td {
+    background-color: white;
+}
+
+
+
+.details-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 17px;
+}
+
+.close-btn {
+    background-color: #a64f7b;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 13px 32px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background-color: #873e64;
+}

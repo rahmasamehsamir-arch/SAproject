@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Status</title>
+
+    <link rel="stylesheet" href="CSS/payment-status.css">
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon"> <i class="fa-solid fa-graduation-cap"></i></span>
+            <h2>Student Course Registration System</h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="student-home.html">Available Courses</a>
+            </li>
+
+            <li>
+                <a href="my-courses.html">My Courses</a>
+            </li>
+
+            <li>
+                <a href="weekly-schedule.html">Weekly Schedule</a>
+            </li>
+
+            <li>
+                <a href="payment-status.html" class="active">
+                    Payment Status
+                </a>
+            </li>
+
+            <li class="logout">
+                <a href="index.html">Logout</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+
+    <main class="container">
+
+        <h1>Payment Status</h1>
+
+
+    
+
+        <section class="payment-table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Payment ID</th>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Amount</th>
+                        <th>Currency</th>
+                        <th>Payment Date & Time</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>PAY1001</td>
+                        <td>CS101</td>
+                        <td>Introduction to Programming</td>
+                        <td>500</td>
+                        <td>EGP</td>
+                        <td>2026-12-01 10:25 PM</td>
+
+                        <td>
+                            <span class="status successful">
+                                Successful
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="view-btn">
+                                View Details
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>PAY1002</td>
+                        <td>CS102</td>
+                        <td>Data Structures</td>
+                        <td>500</td>
+                        <td>EGP</td>
+                        <td>2026-12-02 01:40 PM</td>
+
+                        <td>
+                            <span class="status pending">
+                                Pending
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="view-btn">
+                                View Details
+                            </button>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>PAY1003</td>
+                        <td>IT201</td>
+                        <td>Database Systems</td>
+                        <td>500</td>
+                        <td>EGP</td>
+                        <td>2026-12-02 03:15 PM</td>
+
+                        <td>
+                            <span class="status failed">
+                                Failed
+                            </span>
+                        </td>
+
+                        <td>
+                            <button class="view-btn">
+                                View Details
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+ 
+
+        <section class="payment-details">
+
+            <div class="details-header">
+                <h2>Payment Details</h2>
+                <span class="close-icon">×</span>
+            </div>
+
+
+            <div class="details-body">
+
+                <table class="details-table">
+
+                    <tr>
+                        <th>Payment ID:</th>
+                        <td>PAY1001</td>
+                    </tr>
+
+                    <tr>
+                        <th>Course:</th>
+                        <td>CS101 - Introduction to Programming</td>
+                    </tr>
+
+                    <tr>
+                        <th>Amount:</th>
+                        <td>500</td>
+                    </tr>
+
+                    <tr>
+                        <th>Currency:</th>
+                        <td>EGP</td>
+                    </tr>
+
+                    <tr>
+                        <th>Payment Date & Time:</th>
+                        <td>2026-12-01 10:25 PM</td>
+                    </tr>
+
+                    <tr>
+                        <th>Status:</th>
+                        <td>
+                            <span class="status successful">
+                                Successful
+                            </span>
+                        </td>
+                    </tr>
+
+                </table>
+
+
+                <div class="details-footer">
+                    <button class="close-btn">Close</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

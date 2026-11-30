@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home-Page | Student-Courses</title>
+
+    <link rel="stylesheet" href="CSS/student-home.css">
+     <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon"> <i class="fa-solid fa-graduation-cap"></i></span>
+            <h2>Student Course Registration System</h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#" class="active">Available Courses</a>
+            </li>
+
+            <li>
+                <a href="my-courses.html">My Courses</a>
+            </li>
+
+            <li>
+                <a href="weekly-schedule.html">Weekly Schedule</a>
+            </li>
+
+            <li>
+                <a href="payment-status.html">Payment Status</a>
+            </li>
+
+            <li class="logout">
+                <a href="index.html">Logout</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+  
+
+    <main class="container">
+
+        <h1>Available Courses</h1>
+
+
+      
+
+        <section class="filter-box">
+
+            <div class="filter-group search-group">
+
+                <label for="search">Search (Course Name or Code)</label>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Enter course name or code"
+>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label for="department">Department</label>
+
+                <select id="department">
+
+                    <option>All Departments</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Software Engineering</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label for="schedule">Schedule</label>
+
+                <select id="schedule">
+
+                    <option>All Schedules</option>
+                    <option>Sunday, Tuesday</option>
+                    <option>Monday, Wednesday</option>
+
+                </select>
+
+            </div>
+
+
+            <button class="search-btn">Search</button>
+
+            <button class="clear-btn">Clear Filters</button>
+
+        </section>
+
+
+      
+
+        <section class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Department</th>
+                        <th>Schedule</th>
+                        <th>Available Seats</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+                        <td>CS101</td>
+                        <td>Introduction to Programming</td>
+                        <td>Computer Science</td>
+                        <td>Sun, Tue 10:00 - 11:30</td>
+                        <td>25</td>
+                        <td>
+                            <a href="courses-details.html"><button class="view-btn">View Details</button></a>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>CS102</td>
+                        <td>Data Structures</td>
+                        <td>Computer Science</td>
+                        <td>Mon, Wed 12:00 - 1:30</td>
+                        <td>18</td>
+                        <td>
+                           <a href="courses-details.html"><button class="view-btn">View Details</button></a>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>IT201</td>
+                        <td>Database Systems</td>
+                        <td>Information Technology</td>
+                        <td>Sun, Tue 2:00 - 3:30</td>
+                        <td>20</td>
+                        <td>
+                            <a href="courses-details.html"><button class="view-btn">View Details</button></a>
+                        </td>
+                    </tr>
+
+
+                    <tr>
+                        <td>SE301</td>
+                        <td>Software Engineering</td>
+                        <td>Software Engineering</td>
+                        <td>Mon, Wed 10:00 - 11:30</td>
+                        <td>15</td>
+                        <td>
+                             <a href="courses-details.html"><button class="view-btn">View Details</button></a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

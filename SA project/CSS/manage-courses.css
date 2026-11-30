@@ -1,0 +1,316 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+
+
+.top-navbar {
+    width: 100%;
+    height: 90px;
+
+    background: linear-gradient(to right, #a64f7b, #b33f73);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 35px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 48px;
+}
+
+.logo h2 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+
+
+.admin-menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.admin-icon {
+    font-size: 32px;
+}
+
+.arrow {
+    font-size: 25px;
+}
+
+.nav-divider {
+    height: 40px;
+    width: 2px;
+    background-color: white;
+    margin: 0 15px;
+}
+
+.admin-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+}
+
+
+
+
+.main-layout {
+    display: flex;
+    min-height: 570px;
+}
+
+
+
+
+.sidebar {
+    width: 285px;
+    min-height: 570px;
+
+    background-color: #f9eff4;
+
+    border-right: 2px solid #e5dce1;
+
+    padding: 45px 7px;
+}
+
+.sidebar-links {
+    list-style: none;
+}
+
+.sidebar-links li {
+    margin-bottom: 12px;
+}
+
+.sidebar-links a {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 18px 15px;
+
+    color: #282828;
+    text-decoration: none;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    border-radius: 10px;
+}
+
+.side-icon {
+    font-size: 30px;
+}
+
+.sidebar-links a:hover {
+    background-color: #f0dce6;
+}
+
+.sidebar-links .active {
+    background-color: #a64f7b;
+    color: white;
+}
+
+
+
+.content {
+    flex: 1;
+    padding: 35px 22px;
+}
+
+
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    margin-bottom: 22px;
+}
+
+.page-heading h1 {
+    color: #8e164d;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.admin-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 22px;
+
+    background-color: #f8dce8;
+    color: #851344;
+
+    border-radius: 35px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.admin-badge span {
+    font-size: 27px;
+}
+
+
+
+
+.info-message {
+    width: 100%;
+    min-height: 72px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 15px 25px;
+
+    background-color: #fff4cf;
+    border: 2px solid #f0dfa7;
+    border-radius: 12px;
+
+    margin-bottom: 28px;
+}
+
+.info-icon {
+    font-size: 32px;
+    font-weight: bold;
+    color: #90164d;
+}
+
+.info-message p {
+    font-size: 21px;
+    color: #222222;
+}
+
+
+
+
+.table-container {
+    width: 100%;
+
+    border: 2px solid #dedede;
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+
+
+thead {
+    background-color: #a43d70;
+    color: white;
+}
+
+thead th {
+    padding: 19px 12px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    white-space: nowrap;
+}
+
+
+
+tbody td {
+    padding: 17px 12px;
+
+    font-size: 19px;
+
+    border: 1px solid #dedede;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faf5f8;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #f4e5ed;
+}
+
+
+
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.action-buttons button {
+    width: 65px;
+    height: 52px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 27px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+
+.view-btn {
+    background-color: #f8dce8;
+    color: #8c194f;
+}
+
+.view-btn:hover {
+    background-color: #f0c4d8;
+}
+
+
+
+.delete-btn {
+    background-color: #a43d70;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #851344;
+}

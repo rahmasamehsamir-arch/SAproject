@@ -1,0 +1,225 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+
+
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    background: linear-gradient(to right, #a64f7b, #b65c83);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 45px;
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 5px;
+}
+
+.nav-links a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 18px;
+    border-radius: 10px;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-links .active {
+    background-color: white;
+    color: #a64f7b;
+}
+
+.nav-links .logout {
+    border-left: 2px solid white;
+    margin-left: 12px;
+    padding-left: 12px;
+}
+
+
+
+
+.container {
+    padding: 45px 30px;
+}
+
+
+
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    color: #a64f7b;
+    font-size: 42px;
+}
+
+
+
+
+.print-btn {
+    background-color: #a64f7b;
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 16px 25px;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.print-btn span {
+    margin-right: 10px;
+    font-size: 23px;
+}
+
+.print-btn:hover {
+    background-color: #873e64;
+}
+
+
+
+
+.schedule-container {
+    width: 100%;
+    border: 2px solid #dedede;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    text-align: center;
+}
+
+
+
+
+.schedule-table thead {
+    background-color: #a64f7b;
+    color: white;
+}
+
+.schedule-table thead th {
+    height: 60px;
+    font-size: 22px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+
+
+
+.schedule-table .time {
+    width: 210px;
+    background-color: #f8f1f5;
+    color: #171717;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    border: 1px solid #dedede;
+}
+
+
+
+
+.schedule-table td {
+    height: 67px;
+    border: 1px solid #dedede;
+    background-color: white;
+    padding: 5px;
+}
+
+
+
+
+
+.course {
+    width: 100%;
+    height: 100%;
+
+    background-color: #f6dfe9;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 5px;
+    gap: 3px;
+
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.course strong {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.course span {
+    display: block;
+}
+
+
+
+
+.course:hover {
+    background-color: #efd0df;
+}

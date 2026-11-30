@@ -1,0 +1,186 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #171717;
+}
+
+
+
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(to right, #a64f7b, #b65c83);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo-icon {
+    font-size: 45px;
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 5px;
+}
+
+.nav-links a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 18px;
+    border-radius: 10px;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-links .active {
+    background-color: white;
+    color: #a64f7b;
+}
+
+.nav-links .logout {
+    border-left: 2px solid white;
+    margin-left: 12px;
+    padding-left: 12px;
+}
+
+
+
+
+.container {
+    padding: 45px 28px;
+}
+
+.container h1 {
+    color: #a64f7b;
+    font-size: 42px;
+    margin-bottom: 32px;
+}
+
+
+
+
+.courses-container {
+    width: 100%;
+    min-height: 710px;
+
+    border: 2px solid #dedede;
+    border-radius: 12px;
+
+    padding: 25px 13px;
+}
+
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background-color: #a64f7b;
+    color: white;
+}
+
+th {
+    padding: 18px 22px;
+    font-size: 19px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+td {
+    padding: 16px 22px;
+    font-size: 18px;
+    border: 1px solid #dedede;
+    white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f5f7;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+tbody tr:hover {
+    background-color: #f2e5ec;
+}
+
+
+
+
+.status {
+    display: inline-block;
+
+    background-color: #d9f2dc;
+    color: #176b2b;
+
+    padding: 10px 17px;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+
+.drop-btn {
+    background-color: #a64f7b;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 12px 24px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.drop-btn:hover {
+    background-color: #873e64;
+}
+
+.trash-icon {
+    font-size: 19px;
+    margin-right: 8px;
+}
