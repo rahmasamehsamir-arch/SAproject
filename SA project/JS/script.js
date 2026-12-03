@@ -1,16 +1,14 @@
 
+// ===================================
+// 1. Initialize Users
+// ===================================
+
+let users = JSON.parse(localStorage.getItem("users")) || [];
 
 
-
-
-// 1. Selected Role
-
-
-let selectedRole = localStorage.getItem("selectedRole") || "student";
-
-
-// 2. Admin Demo Account
-
+// ===================================
+// 2. Demo Admin Account
+// ===================================
 
 const adminAccount = {
     name: "Admin",
@@ -18,6 +16,12 @@ const adminAccount = {
     password: "Admin123!",
     role: "admin"
 };
+
+
+// ===================================
+// 3. Demo Course Manager Account
+// ===================================
+
 const managerAccount = {
     name: "Course Manager",
     email: "manager@helwan.edu.eg",
@@ -26,72 +30,41 @@ const managerAccount = {
 };
 
 
-// 3. Initialize Users
+// ===================================
+// 4. Add Demo Accounts
+// ===================================
 
+// Add or update Admin demo account
+let adminIndex = users.findIndex(
+    user => user.email.toLowerCase() === adminAccount.email.toLowerCase()
+);
 
-let users = JSON.parse(localStorage.getItem("users")) || [];
-
-// Add demo admin if it doesn't exist
-if (!users.some(user => user.role === "admin")) {
-
+if (adminIndex === -1) {
     users.push(adminAccount);
-
-    localStorage.setItem("users", JSON.stringify(users));
-
+} else {
+    users[adminIndex] = adminAccount;
 }
-// Add demo manager if it doesn't exist
 
-if (!users.some(user => user.role === "manager")) {
 
+// Add or update Course Manager demo account
+let managerIndex = users.findIndex(
+    user => user.email.toLowerCase() === managerAccount.email.toLowerCase()
+);
+
+if (managerIndex === -1) {
     users.push(managerAccount);
-
-    localStorage.setItem("users", JSON.stringify(users));
-
+} else {
+    users[managerIndex] = managerAccount;
 }
 
 
-// 4. Select User Role
+// Save users
+localStorage.setItem("users", JSON.stringify(users));
 
 
-function selectRole(role) {
-
-    selectedRole = role;
-console.log("Selected role:", role);
-    // Save selected role
-    localStorage.setItem("selectedRole", role);
-
-    const studentBtn = document.getElementById("studentBtn");
-    const adminBtn = document.getElementById("adminBtn");
-    const adBtn = document.getElementById("adBtn");
-
-    // Remove active class from all buttons
-    if (studentBtn) studentBtn.classList.remove("active");
-    if (adminBtn) adminBtn.classList.remove("active");
-    if (adBtn) adBtn.classList.remove("active");
-
-    // Activate selected button
-    if (role === "student" && studentBtn) {
-
-        studentBtn.classList.add("active");
-
-    }
-    else if (role === "admin" && adminBtn) {
-
-        adminBtn.classList.add("active");
-
-    }
-    else if (role === "manager" && adBtn) {
-
-        adBtn.classList.add("active");
-
-    }
-
-}
-
-
-
-// 5. Login
-
+// ===================================
+// 5. Login System
+// ===================================
 
 const loginForm = document.getElementById("loginForm");
 
@@ -102,6 +75,7 @@ if (loginForm) {
         event.preventDefault();
 
         const email = document.getElementById("email").value.trim();
+
         const password = document.getElementById("password").value;
 
         const error = document.getElementById("loginError");
@@ -111,17 +85,15 @@ if (loginForm) {
         // Get latest users
         users = JSON.parse(localStorage.getItem("users")) || [];
 
-        // Get selected role
-        selectedRole = localStorage.getItem("selectedRole") || "student";
 
-        // Find matching account
+        // Find account using email and password
         const user = users.find(function(account) {
 
             return account.email.toLowerCase() === email.toLowerCase()
-                && account.password === password
-                && account.role === selectedRole;
+                && account.password === password;
 
         });
+
 
         // Check account
         if (!user) {
@@ -132,7 +104,8 @@ if (loginForm) {
 
         }
 
-        // Save logged-in user
+
+        // Save current logged-in user
         localStorage.setItem("currentUser", JSON.stringify({
 
             name: user.name,
@@ -143,19 +116,28 @@ if (loginForm) {
 
 
         // Redirect according to role
+
         if (user.role === "student") {
 
             window.location.href = "student-home.html";
 
         }
+
         else if (user.role === "admin") {
 
             window.location.href = "admin-dashboard.html";
 
         }
+
         else if (user.role === "manager") {
 
             window.location.href = "manager-manage-courses.html";
+
+        }
+
+        else {
+
+            error.textContent = "Unknown account role.";
 
         }
 
@@ -164,9 +146,9 @@ if (loginForm) {
 }
 
 
-
+// ===================================
 // 6. Create Account
-
+// ===================================
 
 const registerForm = document.getElementById("registerForm");
 
@@ -229,17 +211,13 @@ if (registerForm) {
         }
 
 
-        // Get selected role
-        selectedRole = localStorage.getItem("selectedRole") || "student";
-
-
-        // Create new account
+        // Create new Student account
         const newUser = {
 
             name: name,
             email: email,
             password: password,
-            role: selectedRole
+            role: "student"
 
         };
 
@@ -261,7 +239,9 @@ if (registerForm) {
 }
 
 
-
+// ===================================
+// 7. Forgot Password
+// ===================================
 
 function forgotPassword(event) {
 
@@ -270,16 +250,3 @@ function forgotPassword(event) {
     alert("Please contact the administrator to reset your password.");
 
 }
-
-
-
-
-document.addEventListener("DOMContentLoaded", function() {
-
-    if (document.getElementById("studentBtn")) {
-
-        selectRole(selectedRole);
-
-    }
-
-});
